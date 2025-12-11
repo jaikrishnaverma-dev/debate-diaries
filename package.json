@@ -1,0 +1,45 @@
+{
+  "name": "debate-diaries",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ag-ui/client": "^0.0.41",
+    "@ag-ui/langgraph": "^0.0.19",
+    "@copilotkit/react-core": "latest",
+    "@copilotkit/react-ui": "latest",
+    "@copilotkit/runtime": "latest",
+    "@types/bcryptjs": "^2.4.6",
+    "autoprefixer": "^10.4.0",
+    "axios": "^1.6.0",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "date-fns": "^4.1.0",
+    "mongodb": "^6.3.0",
+    "mongoose": "^8.0.0",
+    "next": "^15.0.0",
+    "next-auth": "^4.24.0",
+    "postcss": "^8.4.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.48.0",
+    "recharts": "^2.10.0",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1",
+    "tailwindcss": "^3.3.0",
+    "zod": "^3.22.0",
+    "zustand": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.0",
+    "eslint": "^8.55.0",
+    "eslint-config-next": "^15.0.0",
+    "typescript": "^5.3.0"
+  }
+}
